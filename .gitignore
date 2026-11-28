@@ -1,0 +1,7 @@
+target/
+data/
+apache-maven-*/
+*.log
+.idea/
+*.iml
+.vscode/

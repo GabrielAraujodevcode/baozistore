@@ -1,0 +1,286 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 892 >>
+stream
+0.970 0.985 1.000 rg 0 0 595 842 re f
+1.000 1.000 1.000 RG 1 w [] 0 d 0 0 595 842 re S [] 0 d
+0.180 0.380 0.620 rg BT /F2 13 Tf 1 0 0 1 90.0 640.0 Tm (TRABALHO DE DESENVOLVIMENTO WEB) Tj ET
+0.180 0.380 0.620 rg BT /F2 13 Tf 1 0 0 1 90.0 607.0 Tm (BACK-END · 2026) Tj ET
+0.080 0.220 0.400 rg BT /F2 34 Tf 1 0 0 1 90.0 530.0 Tm (Baozi Store) Tj ET
+0.290 0.360 0.450 rg BT /F1 16 Tf 1 0 0 1 90.0 494.0 Tm (API REST para clientes, produtos e pedidos) Tj ET
+0.250 0.480 0.730 RG 2 w 90 465 m 505 465 l S
+0.100 0.160 0.250 rg BT /F2 13 Tf 1 0 0 1 90.0 395.0 Tm (Aluno: Gabriel Henrique) Tj ET
+0.100 0.160 0.250 rg BT /F1 13 Tf 1 0 0 1 90.0 369.0 Tm (RU: 5171475) Tj ET
+0.290 0.360 0.450 rg BT /F1 11 Tf 1 0 0 1 90.0 343.0 Tm (Java 17 · Spring Boot · Spring Data JPA · H2) Tj ET
+0.650 0.290 0.100 rg BT /F1 9 Tf 1 0 0 1 90.0 85.0 Tm (Rascunho do relatório — evidências e repositório pendentes) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 6422 >>
+stream
+0.090 0.230 0.410 rg BT /F2 17 Tf 1 0 0 1 50.0 790.0 Tm (1. Descrição do estudo de caso) Tj ET
+0.780 0.850 0.930 RG 2 w 50 780 m 545 780 l S
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 756.0 Tm (A Baozi Store é uma pequena loja que vende pãozinho chinês por unidade. Para organizar as) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 740.0 Tm (vendas, foi desenvolvido um sistema simples para controlar clientes, produtos e pedidos.) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 719.0 Tm (O cliente Gabriel Henrique RU 5171475 foi cadastrado no sistema. A loja vende o produto) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 703.0 Tm (Pãozinho chinês por R$ 8,50 a unidade. Em um determinado momento, esse cliente realizou um) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 687.0 Tm (pedido de 2 unidades. O sistema registra o cliente, o produto comprado e a quantidade) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 671.0 Tm (solicitada.) Tj ET
+0.090 0.230 0.410 rg BT /F2 17 Tf 1 0 0 1 50.0 645.0 Tm (2. Diagrama de caso de uso) Tj ET
+0.780 0.850 0.930 RG 2 w 50 635 m 545 635 l S
+0.100 0.160 0.250 rg BT /F1 10 Tf 1 0 0 1 50.0 611.0 Tm (Ator principal: Usuário da API. Casos de uso: CRUD de Cliente, Produto e Pedido.) Tj ET
+1.000 1.000 1.000 rg 205 90 350 420 re f
+0.300 0.380 0.480 RG 1 w [] 0 d 205 90 350 420 re S [] 0 d
+0.090 0.230 0.410 rg BT /F2 12 Tf 1 0 0 1 295.0 487.0 Tm (Baozi Store API REST) Tj ET
+1 1 1 rg 0.1 0.15 0.22 RG 1.4 w 85 365 m 85 370.5228475 89.4771525 375 95 375 c 100.5228475 375 105 370.5228475 105 365 c 105 359.4771525 100.5228475 355 95 355 c 89.4771525 355 85 359.4771525 85 365 c B
+0.100 0.150 0.220 RG 2 w 95 355 m 95 320 l S
+0.100 0.150 0.220 RG 2 w 78 342 m 112 342 l S
+0.100 0.150 0.220 RG 2 w 95 320 m 80 297 l S
+0.100 0.150 0.220 RG 2 w 95 320 m 110 297 l S
+0.100 0.160 0.250 rg BT /F2 10 Tf 1 0 0 1 52.0 278.0 Tm (Usuário) Tj ET
+0.100 0.160 0.250 rg BT /F2 10 Tf 1 0 0 1 52.0 265.0 Tm (da API) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 182 430 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 184 430 m 184 439.9411255 211.31063025 448 245 448 c 278.68936974999997 448 306 439.9411255 306 430 c 306 420.0588745 278.68936974999997 412 245 412 c 211.31063025 412 184 420.0588745 184 430 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 220.9 427.0 Tm (Criar cliente) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 182 350 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 184 350 m 184 359.9411255 211.31063025 368 245 368 c 278.68936974999997 368 306 359.9411255 306 350 c 306 340.0588745 278.68936974999997 332 245 332 c 211.31063025 332 184 340.0588745 184 350 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 217.2 347.0 Tm (Listar clientes) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 182 270 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 184 270 m 184 279.9411255 211.31063025 288 245 288 c 278.68936974999997 288 306 279.9411255 306 270 c 306 260.0588745 278.68936974999997 252 245 252 c 211.31063025 252 184 260.0588745 184 270 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 208.0 267.0 Tm (Consultar cliente ID) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 182 190 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 184 190 m 184 199.9411255 211.31063025 208 245 208 c 278.68936974999997 208 306 199.9411255 306 190 c 306 180.0588745 278.68936974999997 172 245 172 c 211.31063025 172 184 180.0588745 184 190 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 217.2 187.0 Tm (Excluir cliente) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 317 430 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 319 430 m 319 439.9411255 346.31063025000003 448 380 448 c 413.68936974999997 448 441 439.9411255 441 430 c 441 420.0588745 413.68936974999997 412 380 412 c 346.31063025000003 412 319 420.0588745 319 430 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 355.9 427.0 Tm (Criar produto) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 317 350 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 319 350 m 319 359.9411255 346.31063025000003 368 380 368 c 413.68936974999997 368 441 359.9411255 441 350 c 441 340.0588745 413.68936974999997 332 380 332 c 346.31063025000003 332 319 340.0588745 319 350 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 352.2 347.0 Tm (Listar produtos) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 317 270 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 319 270 m 319 279.9411255 346.31063025000003 288 380 288 c 413.68936974999997 288 441 279.9411255 441 270 c 441 260.0588745 413.68936974999997 252 380 252 c 346.31063025000003 252 319 260.0588745 319 270 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 343.0 267.0 Tm (Consultar produto ID) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 317 190 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 319 190 m 319 199.9411255 346.31063025000003 208 380 208 c 413.68936974999997 208 441 199.9411255 441 190 c 441 180.0588745 413.68936974999997 172 380 172 c 346.31063025000003 172 319 180.0588745 319 190 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 352.2 187.0 Tm (Excluir produto) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 452 430 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 454 430 m 454 439.9411255 481.31063025000003 448 515 448 c 548.68936975 448 576 439.9411255 576 430 c 576 420.0588745 548.68936975 412 515 412 c 481.31063025000003 412 454 420.0588745 454 430 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 492.8 427.0 Tm (Criar pedido) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 452 350 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 454 350 m 454 359.9411255 481.31063025000003 368 515 368 c 548.68936975 368 576 359.9411255 576 350 c 576 340.0588745 548.68936975 332 515 332 c 481.31063025000003 332 454 340.0588745 454 350 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 489.1 347.0 Tm (Listar pedidos) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 452 270 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 454 270 m 454 279.9411255 481.31063025000003 288 515 288 c 548.68936975 288 576 279.9411255 576 270 c 576 260.0588745 548.68936975 252 515 252 c 481.31063025000003 252 454 260.0588745 454 270 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 479.9 267.0 Tm (Consultar pedido ID) Tj ET
+0.680 0.730 0.800 RG 0.65 w 107 342 m 452 190 l S
+0.92 0.96 1 rg 0.14 0.39 0.8 RG 1.4 w 454 190 m 454 199.9411255 481.31063025000003 208 515 208 c 548.68936975 208 576 199.9411255 576 190 c 576 180.0588745 548.68936975 172 515 172 c 481.31063025000003 172 454 180.0588745 454 190 c B
+0.100 0.160 0.250 rg BT /F1 7.5 Tf 1 0 0 1 489.1 187.0 Tm (Excluir pedido) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4845 >>
+stream
+0.090 0.230 0.410 rg BT /F2 17 Tf 1 0 0 1 50.0 790.0 Tm (3. Especificação da API) Tj ET
+0.780 0.850 0.930 RG 2 w 50 780 m 545 780 l S
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 756.0 Tm (API JSON, banco relacional H2 e arquitetura MVC do Spring: modelos, repositórios Spring) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 740.0 Tm (Data JPA e controladores REST.) Tj ET
+0.090 0.230 0.410 rg BT /F2 12 Tf 1 0 0 1 50.0 716.0 Tm (Entidades) Tj ET
+0.950 0.970 0.990 rg 50 677 495 28 re f
+0.780 0.820 0.870 RG 1 w [] 0 d 50 677 495 28 re S [] 0 d
+0.100 0.160 0.250 rg BT /F2 9 Tf 1 0 0 1 58.0 687.0 Tm (Cliente) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 150.0 687.0 Tm (id \(Long\), nome \(String\), clienteDesde \(LocalDate\)) Tj ET
+0.950 0.970 0.990 rg 50 646 495 28 re f
+0.780 0.820 0.870 RG 1 w [] 0 d 50 646 495 28 re S [] 0 d
+0.100 0.160 0.250 rg BT /F2 9 Tf 1 0 0 1 58.0 656.0 Tm (Produto) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 150.0 656.0 Tm (id \(Long\), nome \(String\), preco \(BigDecimal\), estoque \(Boolean\)) Tj ET
+0.950 0.970 0.990 rg 50 615 495 28 re f
+0.780 0.820 0.870 RG 1 w [] 0 d 50 615 495 28 re S [] 0 d
+0.100 0.160 0.250 rg BT /F2 9 Tf 1 0 0 1 58.0 625.0 Tm (Pedido) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 150.0 625.0 Tm (id \(Long\), clienteId \(Long\), produtoId \(Long\), quantidade \(Integer\)) Tj ET
+0.090 0.230 0.410 rg BT /F2 12 Tf 1 0 0 1 50.0 595.0 Tm (Endpoints implementados) Tj ET
+0.970 0.980 0.990 rg 50 559 495 22 re f
+0.970 0.980 0.990 RG 1 w [] 0 d 50 559 495 22 re S [] 0 d
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 566.0 Tm (POST) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 566.0 Tm (/api/clientes) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 566.0 Tm (Criar cliente) Tj ET
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 544.0 Tm (GET) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 544.0 Tm (/api/clientes) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 544.0 Tm (Listar clientes) Tj ET
+0.970 0.980 0.990 rg 50 515 495 22 re f
+0.970 0.980 0.990 RG 1 w [] 0 d 50 515 495 22 re S [] 0 d
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 522.0 Tm (GET) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 522.0 Tm (/api/clientes/{id}) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 522.0 Tm (Consultar cliente) Tj ET
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 500.0 Tm (DELETE) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 500.0 Tm (/api/clientes/{id}) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 500.0 Tm (Excluir cliente) Tj ET
+0.970 0.980 0.990 rg 50 471 495 22 re f
+0.970 0.980 0.990 RG 1 w [] 0 d 50 471 495 22 re S [] 0 d
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 478.0 Tm (POST) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 478.0 Tm (/api/produtos) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 478.0 Tm (Criar produto) Tj ET
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 456.0 Tm (GET) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 456.0 Tm (/api/produtos) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 456.0 Tm (Listar produtos) Tj ET
+0.970 0.980 0.990 rg 50 427 495 22 re f
+0.970 0.980 0.990 RG 1 w [] 0 d 50 427 495 22 re S [] 0 d
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 434.0 Tm (GET) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 434.0 Tm (/api/produtos/{id}) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 434.0 Tm (Consultar produto) Tj ET
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 412.0 Tm (DELETE) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 412.0 Tm (/api/produtos/{id}) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 412.0 Tm (Excluir produto) Tj ET
+0.970 0.980 0.990 rg 50 383 495 22 re f
+0.970 0.980 0.990 RG 1 w [] 0 d 50 383 495 22 re S [] 0 d
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 390.0 Tm (POST) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 390.0 Tm (/api/pedidos) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 390.0 Tm (Criar pedido) Tj ET
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 368.0 Tm (GET) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 368.0 Tm (/api/pedidos) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 368.0 Tm (Listar pedidos) Tj ET
+0.970 0.980 0.990 rg 50 339 495 22 re f
+0.970 0.980 0.990 RG 1 w [] 0 d 50 339 495 22 re S [] 0 d
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 346.0 Tm (GET) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 346.0 Tm (/api/pedidos/{id}) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 346.0 Tm (Consultar pedido) Tj ET
+0.100 0.300 0.550 rg BT /F2 8.5 Tf 1 0 0 1 56.0 324.0 Tm (DELETE) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 105.0 324.0 Tm (/api/pedidos/{id}) Tj ET
+0.100 0.160 0.250 rg BT /F1 8.5 Tf 1 0 0 1 360.0 324.0 Tm (Excluir pedido) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2091 >>
+stream
+0.090 0.230 0.410 rg BT /F2 17 Tf 1 0 0 1 50.0 790.0 Tm (4. Exemplos de requisições) Tj ET
+0.780 0.850 0.930 RG 2 w 50 780 m 545 780 l S
+0.090 0.230 0.410 rg BT /F2 12 Tf 1 0 0 1 50.0 756.0 Tm (POST /api/clientes) Tj ET
+0.950 0.970 0.990 rg 50 659 495 76 re f
+0.820 0.860 0.900 RG 1 w [] 0 d 50 659 495 76 re S [] 0 d
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 716.0 Tm ({) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 701.0 Tm (  "nome": "Gabriel Henrique RU 5171475",) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 686.0 Tm (  "clienteDesde": "2026-11-28") Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 671.0 Tm (}) Tj ET
+0.090 0.230 0.410 rg BT /F2 12 Tf 1 0 0 1 50.0 634.0 Tm (POST /api/produtos) Tj ET
+0.950 0.970 0.990 rg 50 537 495 76 re f
+0.820 0.860 0.900 RG 1 w [] 0 d 50 537 495 76 re S [] 0 d
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 594.0 Tm ({) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 579.0 Tm (  "nome": "Pãozinho chinês",) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 564.0 Tm (  "preco": 8.50,) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 549.0 Tm (  "estoque": true) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 534.0 Tm (}) Tj ET
+0.090 0.230 0.410 rg BT /F2 12 Tf 1 0 0 1 50.0 512.0 Tm (POST /api/pedidos) Tj ET
+0.950 0.970 0.990 rg 50 415 495 76 re f
+0.820 0.860 0.900 RG 1 w [] 0 d 50 415 495 76 re S [] 0 d
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 472.0 Tm ({) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 457.0 Tm (  "clienteId": 1,) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 442.0 Tm (  "produtoId": 1,) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 427.0 Tm (  "quantidade": 2) Tj ET
+0.150 0.200 0.280 rg BT /F1 9 Tf 1 0 0 1 64.0 412.0 Tm (}) Tj ET
+0.910 0.960 0.990 rg 50 92 495 90 re f
+0.740 0.820 0.900 RG 1 w [] 0 d 50 92 495 90 re S [] 0 d
+0.100 0.160 0.250 rg BT /F1 10 Tf 1 0 0 1 62.0 160.0 Tm (Cadastros bem-sucedidos retornam HTTP 201; consultas retornam 200; exclusões bem-sucedidas) Tj ET
+0.100 0.160 0.250 rg BT /F1 10 Tf 1 0 0 1 62.0 145.0 Tm (retornam 204.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 2017 >>
+stream
+0.090 0.230 0.410 rg BT /F2 17 Tf 1 0 0 1 50.0 790.0 Tm (5. Evidências dos testes no Postman) Tj ET
+0.780 0.850 0.930 RG 2 w 50 780 m 545 780 l S
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 756.0 Tm (As capturas devem mostrar a chamada, o status HTTP e o JSON de resposta. O cadastro do) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 740.0 Tm (cliente Gabriel Henrique RU 5171475 retornou 201 Created e recebeu ID 1.) Tj ET
+1.000 0.970 0.930 rg 50 656 495 55 re f
+0.940 0.550 0.220 RG 1 w [4 3] 0 d 50 656 495 55 re S [] 0 d
+0.550 0.250 0.080 rg BT /F1 10 Tf 1 0 0 1 60.0 694.0 Tm (PENDENTE: inserir a captura real do POST de cliente enviada pelo aluno.) Tj ET
+0.980 0.990 1.000 rg 50 561 495 62 re f
+0.620 0.680 0.750 RG 1 w [4 3] 0 d 50 561 495 62 re S [] 0 d
+0.200 0.270 0.370 rg BT /F2 10 Tf 1 0 0 1 60.0 604.0 Tm (POST do produto e POST do pedido) Tj ET
+0.420 0.470 0.540 rg BT /F1 9 Tf 1 0 0 1 60.0 586.0 Tm (Incluir evidências das duas criações e os dados do estudo de caso.) Tj ET
+0.980 0.990 1.000 rg 50 483 495 62 re f
+0.620 0.680 0.750 RG 1 w [4 3] 0 d 50 483 495 62 re S [] 0 d
+0.200 0.270 0.370 rg BT /F2 10 Tf 1 0 0 1 60.0 526.0 Tm (GET geral) Tj ET
+0.420 0.470 0.540 rg BT /F1 9 Tf 1 0 0 1 60.0 508.0 Tm (Incluir listagens de clientes, produtos e pedidos.) Tj ET
+0.980 0.990 1.000 rg 50 405 495 62 re f
+0.620 0.680 0.750 RG 1 w [4 3] 0 d 50 405 495 62 re S [] 0 d
+0.200 0.270 0.370 rg BT /F2 10 Tf 1 0 0 1 60.0 448.0 Tm (GET por ID) Tj ET
+0.420 0.470 0.540 rg BT /F1 9 Tf 1 0 0 1 60.0 430.0 Tm (Incluir consultas individuais das três entidades.) Tj ET
+0.980 0.990 1.000 rg 50 327 495 62 re f
+0.620 0.680 0.750 RG 1 w [4 3] 0 d 50 327 495 62 re S [] 0 d
+0.200 0.270 0.370 rg BT /F2 10 Tf 1 0 0 1 60.0 370.0 Tm (DELETE) Tj ET
+0.420 0.470 0.540 rg BT /F1 9 Tf 1 0 0 1 60.0 352.0 Tm (Incluir exclusões das três entidades depois de capturar os demais testes.) Tj ET
+0.350 0.400 0.480 rg BT /F1 9 Tf 1 0 0 1 50.0 78.0 Tm (A coleção de requisições está em baozi-store-postman.collection.json.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 1370 >>
+stream
+0.090 0.230 0.410 rg BT /F2 17 Tf 1 0 0 1 50.0 790.0 Tm (6. Repositório do projeto) Tj ET
+0.780 0.850 0.930 RG 2 w 50 780 m 545 780 l S
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 756.0 Tm (O projeto foi implementado em Java com Spring Boot, Spring Data JPA e H2. O código-fonte) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 50.0 740.0 Tm (está organizado nos pacotes model, repository, controller e dto.) Tj ET
+1.000 0.970 0.930 rg 50 639 495 64 re f
+0.940 0.550 0.220 RG 1 w [4 3] 0 d 50 639 495 64 re S [] 0 d
+0.550 0.250 0.080 rg BT /F1 10 Tf 1 0 0 1 60.0 679.0 Tm (PENDENTE: criar/publicar o repositório e inserir aqui o link do GitHub ou similar.) Tj ET
+0.090 0.230 0.410 rg BT /F2 14 Tf 1 0 0 1 50.0 570.0 Tm (Checklist para finalizar) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 65.0 535.0 Tm (?  Inserir todas as capturas exigidas pelo enunciado.) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 65.0 508.0 Tm (?  Conferir se os prints exibem nome/RU, produto, preço e quantidade.) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 65.0 481.0 Tm (?  Publicar o projeto e inserir o link do repositório.) Tj ET
+0.100 0.160 0.250 rg BT /F1 11 Tf 1 0 0 1 65.0 454.0 Tm (?  Atualizar o PDF com as evidências e revisar antes da entrega.) Tj ET
+0.400 0.460 0.530 rg BT /F1 9 Tf 1 0 0 1 50.0 90.0 Tm (Baozi Store API · Desenvolvimento Web Back-End · 2026) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000155 00000 n 
+0000000252 00000 n 
+0000000354 00000 n 
+0000001297 00000 n 
+0000001433 00000 n 
+0000007907 00000 n 
+0000008043 00000 n 
+0000012940 00000 n 
+0000013077 00000 n 
+0000015221 00000 n 
+0000015359 00000 n 
+0000017429 00000 n 
+0000017567 00000 n 
+0000018990 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+19128
+%%EOF

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trabalho de Desenvolvimento Web Back-End — Baozi Store</title>
+<style>
+@page { size: A4; margin: 18mm 17mm; }
+* { box-sizing: border-box; }
+body { margin:0; color:#172033; font: 11pt/1.55 Arial, sans-serif; }
+h1,h2,h3 { color:#173b68; line-height:1.2; }
+h1 { font-size:27pt; margin:0 0 10mm; }
+h2 { font-size:17pt; border-bottom:2px solid #d9e5f4; padding-bottom:3mm; margin:0 0 5mm; }
+h3 { font-size:12pt; margin:5mm 0 2mm; }
+p { margin:2mm 0 4mm; }
+.cover { height:250mm; display:flex; flex-direction:column; justify-content:center; text-align:center; page-break-after:always; }
+.cover .tag { color:#4976a7; text-transform:uppercase; letter-spacing:2px; font-weight:bold; }
+.cover h1 { margin:9mm 0 3mm; font-size:32pt; }
+.cover .subtitle { font-size:16pt; color:#475569; }
+.cover .meta { margin-top:35mm; line-height:2; }
+section { page-break-before:always; }
+.first { page-break-before:auto; }
+.callout { background:#eff6ff; border-left:4px solid #2563eb; padding:4mm 5mm; margin:5mm 0; }
+.pending { color:#9a3412; background:#fff7ed; border:1px dashed #fb923c; padding:4mm; }
+table { border-collapse:collapse; width:100%; margin:4mm 0 7mm; font-size:9.5pt; }
+th,td { border:1px solid #cbd5e1; text-align:left; padding:2.4mm; }
+th { background:#eaf1fa; }
+code,pre { font-family:Consolas,monospace; font-size:9pt; }
+pre { white-space:pre-wrap; background:#f1f5f9; border:1px solid #dbe3ed; padding:4mm; }
+.diagram { width:100%; max-height:190mm; object-fit:contain; }
+.evidence-grid { display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+.evidence { border:1px dashed #94a3b8; border-radius:3mm; min-height:48mm; padding:4mm; color:#64748b; }
+.evidence strong { display:block; color:#334155; margin-bottom:2mm; }
+.small { font-size:9pt; color:#475569; }
+.footer { margin-top:10mm; font-size:9pt; color:#64748b; }
+</style></head>
+<body>
+<div class="cover">
+  <div class="tag">Desenvolvimento Web Back-End · 2026</div>
+  <h1>Baozi Store</h1>
+  <div class="subtitle">API REST para clientes, produtos e pedidos</div>
+  <div class="meta"><b>Aluno:</b> Gabriel Henrique<br><b>RU:</b> 5171475<br><b>Tecnologias:</b> Java 17 · Spring Boot · Spring Data JPA · H2</div>
+</div>
+<section class="first">
+<h2>1. Descrição do estudo de caso</h2>
+<p>A Baozi Store é uma pequena loja que vende pãozinho chinês por unidade. Para organizar as vendas, foi desenvolvido um sistema simples para controlar clientes, produtos e pedidos.</p>
+<p>O cliente <b>Gabriel Henrique RU 5171475</b> foi cadastrado no sistema. A loja vende o produto <b>Pãozinho chinês</b> por <b>R$ 8,50</b> a unidade. Em um determinado momento, o cliente realizou um pedido de <b>2 unidades</b>. O sistema registra o cliente, o produto comprado e a quantidade solicitada.</p>
+<div class="callout"><b>Objetivo:</b> praticar entidades JPA, relacionamento entre dados, endpoints CRUD e testes de uma API REST usando Postman.</div>
+<h2>2. Diagrama de caso de uso</h2>
+<p>O ator principal é o Usuário da API. Ele pode criar, listar, consultar por ID e excluir clientes, produtos e pedidos.</p>
+<img class="diagram" src="diagrama-caso-de-uso.svg" alt="Diagrama UML de caso de uso da Baozi Store API">
+</section>
+<section>
+<h2>3. Especificação da API</h2>
+<p>A API envia e recebe dados em JSON. O banco relacional H2 persiste as entidades. A aplicação segue a arquitetura MVC do Spring, com classes de modelo, repositórios Spring Data JPA e controladores REST.</p>
+<table><thead><tr><th>Entidade</th><th>Campos</th></tr></thead><tbody>
+<tr><td>Cliente</td><td><code>id</code> (Long), <code>nome</code> (String), <code>clienteDesde</code> (LocalDate)</td></tr>
+<tr><td>Produto</td><td><code>id</code> (Long), <code>nome</code> (String), <code>preco</code> (BigDecimal), <code>estoque</code> (Boolean)</td></tr>
+<tr><td>Pedido</td><td><code>id</code> (Long), <code>clienteId</code> (Long), <code>produtoId</code> (Long), <code>quantidade</code> (Integer)</td></tr>
+</tbody></table>
+<table><thead><tr><th>Método</th><th>Endpoint</th><th>Operação</th></tr></thead><tbody>
+<tr><td>POST</td><td><code>/api/clientes</code></td><td>Cadastrar cliente</td></tr><tr><td>GET</td><td><code>/api/clientes</code></td><td>Listar clientes</td></tr><tr><td>GET</td><td><code>/api/clientes/{id}</code></td><td>Consultar cliente por ID</td></tr><tr><td>DELETE</td><td><code>/api/clientes/{id}</code></td><td>Excluir cliente</td></tr>
+<tr><td>POST</td><td><code>/api/produtos</code></td><td>Cadastrar produto</td></tr><tr><td>GET</td><td><code>/api/produtos</code></td><td>Listar produtos</td></tr><tr><td>GET</td><td><code>/api/produtos/{id}</code></td><td>Consultar produto por ID</td></tr><tr><td>DELETE</td><td><code>/api/produtos/{id}</code></td><td>Excluir produto</td></tr>
+<tr><td>POST</td><td><code>/api/pedidos</code></td><td>Registrar pedido</td></tr><tr><td>GET</td><td><code>/api/pedidos</code></td><td>Listar pedidos</td></tr><tr><td>GET</td><td><code>/api/pedidos/{id}</code></td><td>Consultar pedido por ID</td></tr><tr><td>DELETE</td><td><code>/api/pedidos/{id}</code></td><td>Excluir pedido</td></tr>
+</tbody></table>
+</section>
+<section>
+<h2>4. Exemplos de requisições</h2>
+<h3>POST /api/clientes</h3><pre>{"nome":"Gabriel Henrique RU 5171475","clienteDesde":"2026-11-28"}</pre>
+<h3>POST /api/produtos</h3><pre>{"nome":"Pãozinho chinês","preco":8.50,"estoque":true}</pre>
+<h3>POST /api/pedidos</h3><pre>{"clienteId":1,"produtoId":1,"quantidade":2}</pre>
+<div class="callout">Respostas de sucesso dos cadastros são HTTP 201. Consultas retornam HTTP 200 e exclusões bem-sucedidas retornam HTTP 204.</div>
+</section>
+<section>
+<h2>5. Evidências dos testes no Postman</h2>
+<p>As capturas devem mostrar a chamada, o status HTTP e o JSON de resposta. O cliente já foi criado no Postman (ID 1, HTTP 201).</p>
+<div class="pending"><b>Capturas pendentes para completar a entrega:</b> incluir os prints de POST do produto e do pedido; GET de listagem e por ID das três entidades; DELETE das três entidades. Faça as capturas antes de excluir os registros.</div>
+<h3>Cliente — POST realizado (ID 1)</h3><div class="evidence"><strong>Espaço para captura do Postman</strong>Inserir a captura enviada pelo aluno com a resposta 201 Created.</div>
+<h3>Produto e pedido — POST</h3><div class="evidence-grid"><div class="evidence"><strong>POST produto</strong>Inserir captura mostrando nome, preço, estoque e status 201.</div><div class="evidence"><strong>POST pedido</strong>Inserir captura mostrando cliente, produto, quantidade e status 201.</div></div>
+<h3>GET — listagem e consulta por ID</h3><div class="evidence-grid"><div class="evidence"><strong>GET geral</strong>Inserir prints das listas de clientes, produtos e pedidos.</div><div class="evidence"><strong>GET por ID</strong>Inserir prints de consulta individual das três entidades.</div></div>
+<h3>DELETE</h3><div class="evidence"><strong>Exclusões</strong>Inserir prints dos DELETE de cliente, produto e pedido após registrar as demais evidências.</div>
+</section>
+<section>
+<h2>6. Repositório do projeto</h2>
+<p>Projeto implementado em Java com Spring Boot, Spring Data JPA e banco H2. A estrutura do código-fonte acompanha este relatório.</p>
+<div class="pending"><b>Inserir o link do repositório GitHub ou similar</b><br>O repositório ainda precisa ser criado/publicado pelo aluno.</div>
+<p class="footer">Baozi Store API · Trabalho de Desenvolvimento Web Back-End · 2026</p>
+</section>
+</body></html>

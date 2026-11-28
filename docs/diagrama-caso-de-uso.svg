@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #172033; }
+    .title { font-size: 28px; font-weight: 700; }
+    .label { font-size: 17px; }
+    .actor { font-size: 18px; }
+    .boundary { fill: #fff; stroke: #334155; stroke-width: 2; }
+    .usecase { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; }
+    .link { stroke: #64748b; stroke-width: 1.5; }
+  </style>
+  <rect width="1200" height="900" fill="#f8fafc"/>
+  <text x="600" y="48" text-anchor="middle" class="title">Diagrama de Caso de Uso — Baozi Store API</text>
+  <rect x="300" y="85" width="860" height="770" rx="14" class="boundary"/>
+  <text x="730" y="120" text-anchor="middle" class="label" font-weight="700">Baozi Store API REST</text>
+  <g class="link">
+    <line x1="185" y1="465" x2="440" y2="190"/><line x1="185" y1="465" x2="700" y2="190"/><line x1="185" y1="465" x2="960" y2="190"/>
+    <line x1="185" y1="465" x2="440" y2="315"/><line x1="185" y1="465" x2="700" y2="315"/><line x1="185" y1="465" x2="960" y2="315"/>
+    <line x1="185" y1="465" x2="440" y2="440"/><line x1="185" y1="465" x2="700" y2="440"/><line x1="185" y1="465" x2="960" y2="440"/>
+    <line x1="185" y1="465" x2="440" y2="565"/><line x1="185" y1="465" x2="700" y2="565"/><line x1="185" y1="465" x2="960" y2="565"/>
+  </g>
+  <g fill="#fff" stroke="#172033" stroke-width="3">
+    <circle cx="150" cy="410" r="24"/><path d="M150 434v75m-42-43h84m-42 43-32 48m32-48 32 48" fill="none"/>
+  </g>
+  <text x="150" y="590" text-anchor="middle" class="actor">Usuário da API</text>
+  <g class="label" text-anchor="middle">
+    <ellipse cx="440" cy="190" rx="118" ry="35" class="usecase"/><text x="440" y="196">Criar cliente</text>
+    <ellipse cx="700" cy="190" rx="118" ry="35" class="usecase"/><text x="700" y="196">Listar clientes</text>
+    <ellipse cx="960" cy="190" rx="150" ry="35" class="usecase"/><text x="960" y="196">Consultar cliente por ID</text>
+    <ellipse cx="440" cy="315" rx="118" ry="35" class="usecase"/><text x="440" y="321">Excluir cliente</text>
+    <ellipse cx="700" cy="315" rx="118" ry="35" class="usecase"/><text x="700" y="321">Criar produto</text>
+    <ellipse cx="960" cy="315" rx="118" ry="35" class="usecase"/><text x="960" y="321">Listar produtos</text>
+    <ellipse cx="440" cy="440" rx="150" ry="35" class="usecase"/><text x="440" y="446">Consultar produto por ID</text>
+    <ellipse cx="700" cy="440" rx="118" ry="35" class="usecase"/><text x="700" y="446">Excluir produto</text>
+    <ellipse cx="960" cy="440" rx="118" ry="35" class="usecase"/><text x="960" y="446">Criar pedido</text>
+    <ellipse cx="440" cy="565" rx="118" ry="35" class="usecase"/><text x="440" y="571">Listar pedidos</text>
+    <ellipse cx="700" cy="565" rx="150" ry="35" class="usecase"/><text x="700" y="571">Consultar pedido por ID</text>
+    <ellipse cx="960" cy="565" rx="118" ry="35" class="usecase"/><text x="960" y="571">Excluir pedido</text>
+  </g>
+  <text x="730" y="700" text-anchor="middle" class="label" fill="#475569">Operações CRUD implementadas: POST, GET geral, GET por ID e DELETE</text>
+</svg>
